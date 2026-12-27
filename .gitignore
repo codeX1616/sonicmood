@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+artifacts/
+saved_model/
+logs/
+data/raw/
+data/processed/
+*.keras
+*.h5
+*.tflite
+*.npz
+.DS_Store
