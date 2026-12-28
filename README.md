@@ -1,4 +1,4 @@
-# Smart Music Genre & Mood Recommender (TensorFlow / Keras)
+# sonicmood — Smart Music Genre & Mood Recommender (TensorFlow / Keras)
 
 A multi-task audio intelligence system built with **TensorFlow / Keras** that classifies tracks by **genre** and **mood**, learns L2-normalized **track embeddings**, and serves cosine-similarity recommendations via CLI or FastAPI.
 
@@ -22,7 +22,7 @@ Audio (.wav/.mp3) or Synthetic Log-Mel Spectrogram (64 × 128 × 1)
 ## Project Structure
 
 ```text
-music_genre_mood_tf/
+sonicmood/
 ├── src/
 │   ├── config.py        # Audio specs, genre/mood labels, default paths
 │   ├── features.py      # librosa log-mel extraction + synthetic generator
